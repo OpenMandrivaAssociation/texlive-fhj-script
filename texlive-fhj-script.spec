@@ -1,9 +1,9 @@
 %global tl_name fhj-script
-%global tl_revision 79830
+%global tl_revision 79844
 
 Name:		texlive-%{tl_name}
 Epoch:		1
-Version:	4.3
+Version:	4.3b
 Release:	%{tl_revision}.1
 Summary:	Classes and packages for formatting documents for FH JOANNEUM
 Group:		Publishing
